@@ -120,3 +120,12 @@ npm run dev
 
 Администратор: Admin / KorokNET
 Обычные пользователи — регистрируются самостоятельно.
+
+DB_USER=postgres
+DB_PASSWORD=admin
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=korochki_db
+PORT=3000
+JWT_SECRET=15d9910dc961fa07ce17a5b63ed2e912032982af941df3e858dadb807a716e40
+JWT_EXPIRES=24h
